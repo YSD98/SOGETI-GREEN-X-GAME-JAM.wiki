@@ -1,5 +1,4 @@
 # Welcome to the SOGETI-GREEN-X-GAME-JAM !
-Introducing **_TrashMaster_**
 ![DYE-HY_TEAM_108_page-0001](https://user-images.githubusercontent.com/62443679/175658995-ed3a5942-a546-454f-b2e1-f5f1432d18a9.jpg)
 ![DYE-HY_TEAM_108_page-0002](https://user-images.githubusercontent.com/62443679/175659023-91e6333e-a821-407d-b50d-bb67a0f05abe.jpg)
 ![DYE-HY_TEAM_108_page-0003](https://user-images.githubusercontent.com/62443679/175659024-e46542a5-4464-4117-9dad-9a8d35e85afd.jpg)
